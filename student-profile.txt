@@ -1,0 +1,6 @@
+Student Profile Module
+
+1. View student details.
+2. Update academic information.
+3. Maintain technical skills.
+4. Check placement eligibility.
