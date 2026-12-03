@@ -1,0 +1,6 @@
+Company Job Module
+
+1. Add company details.
+2. Publish job vacancies.
+3. Specify eligibility criteria.
+4. Manage recruitment drives.
